@@ -1,2 +1,3 @@
 * Issue templates
-    * [User stories](Template:-User-stories)
+    * [User stories](https://github.com/fxbox/thinkerbell/wiki/Template:-User-stories)
+
