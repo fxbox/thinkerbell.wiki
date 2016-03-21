@@ -1,0 +1,2 @@
+* Issue templates
+    * [User stories]
