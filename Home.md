@@ -1,2 +1,2 @@
 * Issue templates
-    * [User stories]
+    * [User stories](Template:-User-stories)
